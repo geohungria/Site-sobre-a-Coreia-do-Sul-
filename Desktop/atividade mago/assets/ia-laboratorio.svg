@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Ilustracao de tecnologia e inteligencia artificial</title>
+  <desc id="descricao">Painel futurista com circuitos, dados e uma interface central representando inteligencia artificial.</desc>
+  <rect width="900" height="520" fill="#102027"/>
+  <rect x="40" y="40" width="820" height="440" rx="18" fill="#f6fbff"/>
+  <rect x="72" y="74" width="756" height="372" rx="14" fill="#eaf4f8"/>
+  <circle cx="210" cy="190" r="70" fill="#ffb703"/>
+  <circle cx="210" cy="190" r="42" fill="#ffffff"/>
+  <path d="M210 118v-36M210 298v-36M138 190h-38M320 190h-38M158 138l-28-28M290 270l-28-28M158 242l-28 28M290 110l-28 28" stroke="#102027" stroke-width="10" stroke-linecap="round"/>
+  <rect x="410" y="116" width="300" height="58" rx="12" fill="#219ebc"/>
+  <rect x="410" y="204" width="360" height="58" rx="12" fill="#2a9d8f"/>
+  <rect x="410" y="292" width="250" height="58" rx="12" fill="#e76f51"/>
+  <g stroke="#102027" stroke-width="8" stroke-linecap="round">
+    <path d="M290 190h82"/>
+    <path d="M710 145h56v176h-68"/>
+    <path d="M360 321h50"/>
+    <path d="M650 376v34h86"/>
+  </g>
+  <g fill="#102027">
+    <circle cx="372" cy="190" r="11"/>
+    <circle cx="766" cy="145" r="11"/>
+    <circle cx="698" cy="321" r="11"/>
+    <circle cx="360" cy="321" r="11"/>
+    <circle cx="736" cy="410" r="11"/>
+  </g>
+  <text x="452" y="153" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Aprendizado</text>
+  <text x="452" y="241" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Dados</text>
+  <text x="452" y="329" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Automacao</text>
+</svg>
